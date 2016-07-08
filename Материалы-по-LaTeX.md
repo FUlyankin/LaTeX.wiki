@@ -3,13 +3,13 @@
 Подробную инструкцию по установке LaTeX можно найти [[тут | https://github.com/FUlyankin/LaTeX/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-LaTeX]].
 
 
-# Хорошие учебники
+Неплохие книги о LaTeX на русском
+---------------
 
-* Львовский С.М. [[Набор и вёрстка в системе LaTeX|https://github.com/FUlyankin/LaTeX/raw/master/newllang.pdf]]
-* Воронцов К.В.  [[LaTeX в примерах|https://github.com/FUlyankin/LaTeX/raw/master/voron05latex.pdf]]
+* Воронцов, [Latex в примерах](http://www.ccas.ru/voron/download/voron05latex.pdf)
+* Львовский, [Набор и вёрстка в системе Latex](http://www.mccme.ru/free-books/llang/newllang.pdf)
 
-
-Замечание ко всем книжкам! Следует использовать кодировку utf-8 для файлов. Если в книге есть строчка \usepackage[cp1251]{inputenc}, то её нужно заменить на \usepackage[utf8]{inputenc}.
+Замечание ко всем книжкам! Следует использовать кодировку utf-8 для файлов. Если в книге есть строчка `\usepackage[cp1251]{inputenc}`, то её нужно заменить на `\usepackage[utf8]{inputenc}`.
 
 
 # Полезные ссылки и сервисы
@@ -21,4 +21,5 @@
 *  Главный сайт программы [[Geogebra! |https://www.geogebra.org/cms/ru/]]
 *  [[Темы для презентаций |https://www.hartwork.org/beamer-theme-matrix/]] в Beamer!
 
-**Свои вопросы по LaTeX** лучше всего задать на [[tex.stackexchange.com|http://tex.stackexchange.com/ ]].
+**Свои вопросы по LaTeX** лучше всего задать на [tex.stackexchange.com](http://tex.stackexchange.com/)
+
