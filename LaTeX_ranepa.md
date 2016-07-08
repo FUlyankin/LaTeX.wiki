@@ -25,3 +25,6 @@
 
 **Свои вопросы по LaTeX** лучше всего задать на [tex.stackexchange.com](http://tex.stackexchange.com/)
 
+
+Другие курсы по LaTeX
+-------------
