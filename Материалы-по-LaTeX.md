@@ -21,4 +21,4 @@
 *  Главный сайт программы [[Geogebra! |https://www.geogebra.org/cms/ru/]]
 *  [[Темы для презентаций |https://www.hartwork.org/beamer-theme-matrix/]] в Beamer!
 
-** Свои вопросы по LaTeX** лучше всего задать на Лучше всего задать на tex.stackexchange.com.
+** Свои вопросы по LaTeX** лучше всего задать на Лучше всего задать на [[tex.stackexchange.com|tex.stackexchange.com]].
