@@ -1,1 +1,32 @@
-Welcome to the LaTeX wiki!
+Установка LaTeX
+---------------
+
+Подробную инструкцию по установке LaTeX можно найти [[тут | https://github.com/FUlyankin/LaTeX/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-LaTeX]].
+
+
+Неплохие книги о LaTeX на русском
+---------------
+
+* Воронцов, [Latex в примерах](http://www.ccas.ru/voron/download/voron05latex.pdf)
+* Львовский, [Набор и вёрстка в системе Latex](http://www.mccme.ru/free-books/llang/newllang.pdf)
+
+Замечание ко всем книжкам! Следует использовать кодировку utf-8 для файлов. Если в книге есть строчка `\usepackage[cp1251]{inputenc}`, то её нужно заменить на `\usepackage[utf8]{inputenc}`.
+
+
+Полезные ссылки и сервисы
+---------------
+
+*  [[Нарисуй в окошке мышкой символ и получи для него TeX-овскую команду!|http://detexify.kirelabs.org/classify.html]]                  
+*  [[Сервис для конвертации TeX-овского кода в картинку! |http://latex2png.com/]]
+*  [[Сервис для рисования табличек! |http://www.tablesgenerator.com/latex_tables]]
+*  [[Примеры рисунков в tikz! |http://www.texample.net/tikz/]]
+*  Главный сайт программы [[Geogebra! |https://www.geogebra.org/cms/ru/]]
+*  [[Темы для презентаций |https://www.hartwork.org/beamer-theme-matrix/]] в Beamer!
+
+**Свои вопросы по LaTeX** лучше всего задать на [tex.stackexchange.com](http://tex.stackexchange.com/)
+
+
+Другие курсы по LaTeX
+-------------
+
+[Документы и презентации в LaTeX от ВШЭ](https://www.coursera.org/learn/latex/home/welcome). Введение в LaTeX от Высшей Школы Экономики на русском языке!
