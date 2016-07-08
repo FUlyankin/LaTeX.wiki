@@ -29,6 +29,4 @@
 Другие курсы по LaTeX
 -------------
 
-* [Документы и презентации в LaTeX от ВШЭ](https://www.coursera.org/learn/latex/home/welcome)
-Введение в LaTeX от Высшей Школы Экономики на русском языке!
-* 
+[Документы и презентации в LaTeX от ВШЭ](https://www.coursera.org/learn/latex/home/welcome). Введение в LaTeX от Высшей Школы Экономики на русском языке!
