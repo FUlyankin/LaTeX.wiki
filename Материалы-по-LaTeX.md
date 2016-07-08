@@ -1,3 +1,8 @@
+# Установка LaTeX!
+
+* **Windows**
+
+
 # Хорошие учебники
 
 * Львовский С.М. [[Набор и вёрстка в системе LaTeX|https://github.com/FUlyankin/LaTeX/raw/master/newllang.pdf]]
@@ -11,5 +16,6 @@
 *  [[Сервис для рисования табличек! |http://www.tablesgenerator.com/latex_tables]]
 *  [[Примеры рисунков в tikz! |http://www.texample.net/tikz/]]
 *  Главный сайт программы [[Geogebra! |https://www.geogebra.org/cms/ru/]]
-*  [[Форум |http://tex.stackexchange.com/]], на котором можно найти ответ на свои вопросы!
 *  [[Темы для презентаций |https://www.hartwork.org/beamer-theme-matrix/]] в Beamer!
+
+** Свои вопросы по LaTeX** лучше всего задать на Лучше всего задать на [[tex.stackexchange.com|tex.stackexchange.com]].
