@@ -26,7 +26,7 @@ Texmaker - это редактор для теховских файлов. Дл�
 * Установите Texlive и Texmaker (опционально):
 
 
-       sudo apt-get install texlive-full texmaker
+      ``` sudo apt-get install texlive-full texmaker```
 
 
 Texlive - это один из дистрибутивов системы LaTeX. Если латех уже установлен, то заново его ставить не надо.
