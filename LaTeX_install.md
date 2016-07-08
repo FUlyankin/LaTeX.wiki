@@ -1,6 +1,6 @@
 ## О разных дистрибутивах!
 
-## [Установка связки R - LaTeX](https://github.com/bdemeshev/em301/wiki/R)
+### [Установка связки R - R-studio - LaTeX](https://github.com/bdemeshev/em301/wiki/R)
 
 ## Windows
 
