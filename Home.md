@@ -39,6 +39,9 @@
   * 5 фактов о себе с фотографией
 
 
+### Семинар по R, Markdown и Sweave
+* [Хороший туториал](http://www.markdowntutorial.com/) по Markdown.
+
 Другие курсы по LaTeX
 -------------
 
