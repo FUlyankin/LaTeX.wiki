@@ -40,7 +40,7 @@
 
 
 ### Семинар по R, Markdown и Sweave
-* [Хороший туториал](http://www.markdowntutorial.com/) по Markdown.
+* [Хороший туториал](http://www.markdowntutorial.com/) по Markdown. Если у вас есть свободные 10 минут, то их хватит, чтобы изучить его!
 
 Другие курсы по LaTeX
 -------------
