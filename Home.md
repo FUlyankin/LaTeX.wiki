@@ -1,8 +1,3 @@
-Do you want to [[a fun place|www.zombo.com]]?
-Do you want to [a fun place](www.zombo.com)
-
-
-
 Установка LaTeX
 ---------------
 
