@@ -41,12 +41,6 @@
 
 
 ### Семинар по R, Markdown и Sweave
-* [![Хороший туториал][logo]](md)
-
-[logo]: https://ru.wikipedia.org/wiki/Markdown#/media/File:Markdown-mark.svg
-[md]: https://www.google.ru/search?q=markdown&newwindow=1&client=ubuntu&hs=uL5&source=lnms&tbm=isch&sa=X&ved=0ahUKEwi9wora9pXOAhWCjSwKHSe8CacQ_AUICSgC&biw=1319&bih=654#imgrc=NhKBVVP-N3PSyM%3A
-
-
 * [Хороший туториал](http://www.markdowntutorial.com/) по Markdown. Если у вас есть свободные 10 минут, то их хватит, чтобы изучить его!
 * Ещё немножечко Markdown на русском можно найти [тут](http://opp.psy.msu.ru/help.php?file=markdown.html) и [здесь](http://opp.psy.msu.ru/help.php?file=advanced_markdown.html)!
 
