@@ -40,6 +40,9 @@
   * 5 фактов о себе с фотографией
 
 
+### Семинар по beamer
+* [Как создать свою тему](http://hamaluik.com/posts/better-beamer-themes/) инструкция step by step.
+
 ### Семинар по R, Markdown и Sweave
 * [Хороший туториал](http://www.markdowntutorial.com/) по Markdown. Если у вас есть свободные 10 минут, то их хватит, чтобы изучить его!
 * Ещё немножечко Markdown на русском можно найти [тут](http://opp.psy.msu.ru/help.php?file=markdown.html) и [здесь](http://opp.psy.msu.ru/help.php?file=advanced_markdown.html)!
