@@ -29,6 +29,10 @@
 **Свои вопросы по LaTeX** лучше всего задать на [tex.stackexchange.com](http://tex.stackexchange.com/)
 
 
+* Онлайн редактор [[Sharelatex|https://www.sharelatex.com/]]
+* Онлайн редактор [[Overleaf|https://www.overleaf.com/]]
+* [[Примеры | https://www.overleaf.com/latex/templates]] различных документов в LaTeX!
+
 -----
 
 ## Логи семинаров
