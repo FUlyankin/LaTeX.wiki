@@ -53,8 +53,7 @@
 * [Перевод](http://spec.commonmark.org/dingus/) разметки Markdown в HTML!
 
 
-* [Мануал по R-sweawe](https://www.statistik.lmu.de/~leisch/Sweave/Sweave-manual.pdf)
-* [Немного примеров](http://yihui.name/knitr/demo/minimal/) работы в R-sweawe и markdown
+* [Опции в R-sweawe и knitr](http://yihui.name/knitr/options/)
 
 Другие курсы по LaTeX
 -------------
