@@ -54,6 +54,7 @@
 
 
 * [Мануал по R-sweawe](https://www.statistik.lmu.de/~leisch/Sweave/Sweave-manual.pdf)
+* [Немного примеров](http://yihui.name/knitr/demo/minimal/) работы в R-sweawe
 
 Другие курсы по LaTeX
 -------------
