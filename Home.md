@@ -52,6 +52,9 @@
 * Ещё немножечко Markdown на русском можно найти [тут](http://opp.psy.msu.ru/help.php?file=markdown.html) и [здесь](http://opp.psy.msu.ru/help.php?file=advanced_markdown.html)!
 * [Перевод](http://spec.commonmark.org/dingus/) разметки Markdown в HTML!
 
+
+* [Мануал по R-sweawe](https://www.statistik.lmu.de/~leisch/Sweave/Sweave-manual.pdf)
+
 Другие курсы по LaTeX
 -------------
 
