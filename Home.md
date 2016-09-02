@@ -54,6 +54,7 @@
 
 
 * [Опции в R-sweawe и knitr](http://yihui.name/knitr/options/)
+* Небольшой [мануал](https://stat.ethz.ch/R-manual/R-devel/library/utils/doc/Sweave.pdf) по R-sweave
 
 Другие курсы по LaTeX
 -------------
