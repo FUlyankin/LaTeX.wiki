@@ -67,20 +67,18 @@
 
 
 ### Занятие 7: R, Markdown и Sweave
-
+* Основы работы в R-Sweave (R+LaTeX) в [одном файле](https://github.com/FUlyankin/LaTeX/raw/master/sem_7/R%2BLaTeX.Rnw )
+* Основы работы в R-markdown (R+Markdown) в [одном файле]( https://github.com/FUlyankin/LaTeX/raw/master/sem_7/R%20%2B%20Markdown%20.Rmd)
 * [Создание](https://github.com/FUlyankin/LaTeX/raw/master/sem_7/many_pdf.zip) огромного количества похожих pdf
-* [Создание](https://github.com/FUlyankin/LaTeX/raw/master/sem_7/longpfd.zip) одного длинного pdf из похожих частей.
-
-
-
+* [Создание](https://github.com/FUlyankin/LaTeX/raw/master/sem_7/longpfd.zip) одного длинного pdf из похожих частей
+* [Создание]( ) анкет для игры в киллера
 
 * [Хороший туториал](http://www.markdowntutorial.com/) по Markdown. Если у вас есть свободные 10 минут, то их хватит, чтобы изучить его!
 * Ещё немножечко Markdown на русском можно найти [тут](http://opp.psy.msu.ru/help.php?file=markdown.html) и [здесь](http://opp.psy.msu.ru/help.php?file=advanced_markdown.html)!
 * [Перевод](http://spec.commonmark.org/dingus/) разметки Markdown в HTML!
-
-
 * [Опции в R-sweawe и knitr](http://yihui.name/knitr/options/)
 * Небольшой [мануал](https://stat.ethz.ch/R-manual/R-devel/library/utils/doc/Sweave.pdf) по R-sweave
+
 
 Другие курсы по LaTeX
 -------------
