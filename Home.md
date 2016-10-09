@@ -68,8 +68,8 @@
 
 ### Занятие 7: R, Markdown и Sweave
 
-* [Создание](https://github.com/FUlyankin/LaTeX/blob/master/sem_7/many_pdf.zip) огромного количества похожих pdf
-* [Создание](https://github.com/FUlyankin/LaTeX/blob/master/sem_7/longpfd.zip) одного длинного pdf из похожих частей.
+* [Создание](https://github.com/FUlyankin/LaTeX/raw/master/sem_7/many_pdf.zip) огромного количества похожих pdf
+* [Создание](https://github.com/FUlyankin/LaTeX/raw/master/sem_7/longpfd.zip) одного длинного pdf из похожих частей.
 
 
 
