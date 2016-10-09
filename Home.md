@@ -54,18 +54,25 @@
 ## Логи семинаров
 
 ### Занятие 1, дата
-* Уютненькая [Презентация]( )
-* Наш [первый документ]( ) 
-* [Математика в LaTeX]( ) 
+* Уютненькая [Презентация](https://github.com/FUlyankin/LaTeX/raw/master/sem_1/presa.pdf )
+* Наш [первый документ](https://github.com/FUlyankin/LaTeX/raw/master/sem_1/Our%20first%20LaTeX%20doc.tex) 
+* [Математика в LaTeX](https://github.com/FUlyankin/LaTeX/raw/master/sem_1/%D0%BC%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0%20%D0%B2%20LaTeX.tex) 
 * Домашнее задание:
   * Если ты ещё не установил софт, то установи! Как? Смотри выше!
   * Создать свой первый документ в LaTeX! Создать в нём перечень с десятью фактами о себе. Написать пять своих  любимых формулы и две ненавистные. Рассказать почему ты именно так относишься к этим формулам. Вставить своё фото! Не забыть подключить в преамбуле пакет для вставки картинок с помощью команды `\usepackage{graphicx}`!
 
 ### Занятие 2 
+* Теховский файл [Картинки и таблицы](https://github.com/FUlyankin/LaTeX/raw/master/sem_2/%D0%9A%D0%B0%D1%80%D1%82%D0%B8%D0%BD%D0%BA%D0%B8%20%D0%B8%20%D1%82%D0%B0%D0%B1%D0%BB%D0%B8%D1%86%D1%8B.tex) в LaTeX. [Папка с картинками](https://github.com/FUlyankin/LaTeX/raw/master/sem_2/images.zip) для файла.
+* Задания для семинара
 
 ### Занятие 3
+* Теховский файл [Графика и Tikz](https://github.com/FUlyankin/LaTeX/raw/master/sem_3/%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D0%BA%D0%B0%20%D0%B2%20LaTeX.tex)
+* Теховский файл [Свои команды и макросы](https://github.com/FUlyankin/LaTeX/raw/master/sem_3/%D0%BC%D0%B0%D0%BA%D1%80%D0%BE%D1%81%D1%8B%20%D0%B8%20%D1%81%D1%87%D1%91%D1%82%D1%87%D0%B8%D0%BA%D0%B8.tex)
+* Задания для семинара
 
 ### Занятие 4
+
+
 
 ### Занятие 5
 
