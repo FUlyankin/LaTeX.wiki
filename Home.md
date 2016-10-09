@@ -20,24 +20,28 @@
 Полезные ссылки и сервисы
 ---------------
 
-*  [[Нарисуй в окошке мышкой символ и получи для него TeX-овскую команду!|http://detexify.kirelabs.org/classify.html]]                  
-*  [[Сервис для конвертации TeX-овского кода в картинку! |http://latex2png.com/]]
-*  [[Сервис для рисования табличек! |http://www.tablesgenerator.com/latex_tables]]
-*  [[Примеры рисунков в tikz! |http://www.texample.net/tikz/]]
-*  Главный сайт программы [[Geogebra! |https://www.geogebra.org/cms/ru/]]
-*  [[Темы для презентаций |https://www.hartwork.org/beamer-theme-matrix/]] в Beamer!
+*  Куча [различных примеров](http://www.latextemplates.com/) использования LaTeX, шаблоны!
+*  Ещё [куча примеров](https://www.overleaf.com/latex/templates) использования LaTeX, шаблоны!
+*  Нарисуй символ мышкой [в окошечке](http://detexify.kirelabs.org/classify.html) и получи для него Tex-овскую команду!
+*  [Сервис](http://latex2png.com/) для конвертации TeX-овского кода в картинку!
+*  [Сервис](http://www.tablesgenerator.com/latex_tables) для рисования табличек!
+*  [Главная страница](https://www.geogebra.org/cms/ru/) проекта Geogebra!
+*  [Примеры рисунков в tikz](http://www.texample.net/tikz/)                
+*  [Куча](http://tex.stackexchange.com/questions/158668/nice-scientific-pictures-show-off) разной безумной анимации и картинок, сделанных с помощью LaTeX!
+*  [Темы для презентаций](https://www.hartwork.org/beamer-theme-matrix/) в Beamer!
+*  [Три базовые открытые презентации](https://www.overleaf.com/latex/learn/free-online-introduction-to-latex-part-1#.V_o9Bh8xDqN), из которых я кое-что спёр для курса. 
+
 
 **Свои вопросы по LaTeX** лучше всего задать на [tex.stackexchange.com](http://tex.stackexchange.com/)
 
-
 * Онлайн редактор [[Sharelatex|https://www.sharelatex.com/]]
 * Онлайн редактор [[Overleaf|https://www.overleaf.com/]]
-* [[Примеры | https://www.overleaf.com/latex/templates]] различных документов в LaTeX!
+
 
 -----
 ## Agenda
 
-1. Обо всём и ни о чём! Введение в TeX. Мотивация изучать TeX. Математика в LaTeX.
+1. лекция:  Обо всём и ни о чём! Введение в TeX. Мотивация изучать TeX. Математика в LaTeX.
 2. Рисунки и таблицы в LaTeX.
 3. Графика (Tikz). Великая и могучая Geogebra. Собственные команды и макросы.
 4. Оформление документа в целом. Преамбула для души. Некоторые странные пакеты.
@@ -49,22 +53,24 @@
 ------
 ## Логи семинаров
 
-### Семинар 1, 01.01.2016
-* То,что мы делали 
+### Занятие 1, дата
+* Уютненькая [Презентация]( )
+* Наш [первый документ]( ) 
+* [Математика в LaTeX]( ) :1234: 
 * Домашнее задание:
-  * установить софт. Как? Смотри выше!
-  * 5 фактов о себе с фотографией
+  * Если ты ещё не установил софт, то установи! Как? Смотри выше!
+  * Создать свой первый документ в LaTeX! Создать в нём перечень с десятью фактами о себе. Написать пять своих  любимых формулы и две ненавистные. Рассказать почему ты именно так относишься к этим формулам. Вставить своё фото! Не забыть подключить в преамбуле пакет для вставки картинок с помощью команды `\usepackage{graphicx}`!
 
-### Семинар 2, 
-* Математика в LaTeX!
+### Занятие 2 
 
+### Занятие 3
 
+### Занятие 4
 
+### Занятие 5
 
-### Семинар по beamer
+### Занятие 6
 * [Как создать свою тему](http://hamaluik.com/posts/better-beamer-themes/) инструкция step by step.
-
-
 
 ### Занятие 7: R, Markdown и Sweave
 * Основы работы в R-Sweave (R+LaTeX) в [одном файле](https://github.com/FUlyankin/LaTeX/raw/master/sem_7/R%2BLaTeX.Rnw )
@@ -77,7 +83,7 @@
 * [Перевод](http://spec.commonmark.org/dingus/) разметки Markdown в HTML!
 * [Опции в R-sweawe и knitr](http://yihui.name/knitr/options/)
 * Небольшой [мануал](https://stat.ethz.ch/R-manual/R-devel/library/utils/doc/Sweave.pdf) по R-sweave
-
+* А вот [отсюда](https://botthoughts.wordpress.com/2012/05/17/generating-reports-for-different-data-sets-using-brew-and-knitr/) растут ноги этого всего!
 
 Другие курсы по LaTeX
 -------------
