@@ -38,7 +38,14 @@
 * Онлайн редактор [[Overleaf|https://www.overleaf.com/]]
 
 
------
+------
+## Преамбулы
+1. [Преамбула для души]( ) 
+2. [Преамбула по ГОСТ]( )
+
+
+
+------
 ## Agenda
 
 1. лекция:  Обо всём и ни о чём! Введение в TeX. Мотивация изучать TeX. Математика в LaTeX.
@@ -92,6 +99,15 @@
 * [Опции в R-sweawe и knitr](http://yihui.name/knitr/options/)
 * Небольшой [мануал](https://stat.ethz.ch/R-manual/R-devel/library/utils/doc/Sweave.pdf) по R-sweave
 * А вот [отсюда](https://botthoughts.wordpress.com/2012/05/17/generating-reports-for-different-data-sets-using-brew-and-knitr/) растут ноги этого всего!
+
+
+Полезные и не очень виньетки!
+-----------------------
+* [Пакет с todo-шками!](http://ctan.altspu.ru/macros/latex/contrib/todonotes/todonotes.pdf) - Todonotes!
+* [Пакет для оформления кода!](http://mirror.macomnet.net/pub/CTAN/macros/latex/contrib/minted/minted.pdf) - Minted!
+
+
+
 
 Другие курсы по LaTeX
 -------------
