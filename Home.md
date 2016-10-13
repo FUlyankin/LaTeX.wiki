@@ -63,7 +63,7 @@
 
 ### Занятие 2 
 * Теховский файл [Картинки и таблицы](https://github.com/FUlyankin/LaTeX/raw/master/sem_2/%D0%9A%D0%B0%D1%80%D1%82%D0%B8%D0%BD%D0%BA%D0%B8%20%D0%B8%20%D1%82%D0%B0%D0%B1%D0%BB%D0%B8%D1%86%D1%8B.tex) в LaTeX. [Папка с картинками](https://github.com/FUlyankin/LaTeX/raw/master/sem_2/images.zip) для файла.
-* Задания для семинара
+* Задания для семинара 
 
 ### Занятие 3
 * Теховский файл [Графика и Tikz](https://github.com/FUlyankin/LaTeX/raw/master/sem_3/%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D0%BA%D0%B0%20%D0%B2%20LaTeX.tex)
@@ -87,6 +87,7 @@
 * [Создание](https://github.com/FUlyankin/LaTeX/raw/master/sem_7/Killer_game.zip) анкет для игры в киллера
 * [Хороший туториал](http://www.markdowntutorial.com/) по Markdown. Если у вас есть свободные 10 минут, то их хватит, чтобы изучить его!
 * Ещё немножечко Markdown на русском можно найти [тут](http://opp.psy.msu.ru/help.php?file=markdown.html) и [здесь](http://opp.psy.msu.ru/help.php?file=advanced_markdown.html)!
+* [Уроки](http://rmarkdown.rstudio.com/) по Markdown в R!
 * [Перевод](http://spec.commonmark.org/dingus/) разметки Markdown в HTML!
 * [Опции в R-sweawe и knitr](http://yihui.name/knitr/options/)
 * Небольшой [мануал](https://stat.ethz.ch/R-manual/R-devel/library/utils/doc/Sweave.pdf) по R-sweave
