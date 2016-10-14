@@ -85,7 +85,11 @@
 
 ### Занятие 5
 
+
+
 ### Занятие 6
+* [Несколько примеров](https://ru.sharelatex.com/learn/Biblatex_bibliography_styles) использования разных стилей для biber.
+
 * [Как создать свою тему](http://hamaluik.com/posts/better-beamer-themes/) инструкция step by step.
 
 ### Занятие 7: R, Markdown и Sweave
