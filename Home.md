@@ -113,6 +113,7 @@
 * [Пакет для оформления кода!](http://mirror.macomnet.net/pub/CTAN/macros/latex/contrib/minted/minted.pdf) - Minted!
 * [Библиография в bibtex](http://www.ctan.org/pkg/biblatex)
 * [Пакет для Российского ГОСТ](http://www.ctan.org/pkg/biblatex-gost) в bibtex
+* Самый [смешной пакет](https://www.ctan.org/pkg/indentfirst) в мире! 
 
 
 Другие курсы по LaTeX
