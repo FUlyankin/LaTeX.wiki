@@ -98,13 +98,21 @@
 * [Создание](https://github.com/FUlyankin/LaTeX/raw/master/sem_7/many_pdf.zip) огромного количества похожих pdf
 * [Создание](https://github.com/FUlyankin/LaTeX/raw/master/sem_7/longpfd.zip) одного длинного pdf из похожих частей
 * [Создание](https://github.com/FUlyankin/LaTeX/raw/master/sem_7/Killer_game.zip) анкет для игры в киллера
+
+#### Немного больше о Sweave и knitr! 
+Knitr - развитие Sweave. Он был создан для более простой и удобной работы с картинками. Вместе с появлением этого пакета часть опций в Sweave изменилась и стала неактуальной. Появились новые опции.
+
+* [Опции в R-sweawe и knitr](http://yihui.name/knitr/options/)
+* Тут будет ссылка на что-нибудь про brew! 
+* А вот [отсюда](https://botthoughts.wordpress.com/2012/05/17/generating-reports-for-different-data-sets-using-brew-and-knitr/) растут ноги этого всего!
+
+#### Markdown =)
+
 * [Хороший туториал](http://www.markdowntutorial.com/) по Markdown. Если у вас есть свободные 10 минут, то их хватит, чтобы изучить его!
 * Ещё немножечко Markdown на русском можно найти [тут](http://opp.psy.msu.ru/help.php?file=markdown.html) и [здесь](http://opp.psy.msu.ru/help.php?file=advanced_markdown.html)!
-* [Уроки](http://rmarkdown.rstudio.com/) по Markdown в R!
+* [Уроки](http://rmarkdown.rstudio.com/) по Markdown в R! Это шикарная страница. Обязательно посмотрите её!
 * [Перевод](http://spec.commonmark.org/dingus/) разметки Markdown в HTML!
-* [Опции в R-sweawe и knitr](http://yihui.name/knitr/options/)
-* Небольшой [мануал](https://stat.ethz.ch/R-manual/R-devel/library/utils/doc/Sweave.pdf) по R-sweave
-* А вот [отсюда](https://botthoughts.wordpress.com/2012/05/17/generating-reports-for-different-data-sets-using-brew-and-knitr/) растут ноги этого всего!
+
 
 
 Полезные и не очень виньетки!
