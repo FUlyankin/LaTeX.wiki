@@ -112,7 +112,7 @@
 * [Пакет с todo-шками!](http://ctan.altspu.ru/macros/latex/contrib/todonotes/todonotes.pdf) - Todonotes!
 * [Пакет для оформления кода!](http://mirror.macomnet.net/pub/CTAN/macros/latex/contrib/minted/minted.pdf) - Minted!
 * [Библиография в bibtex](http://ctan.altspu.ru/macros/latex/contrib/biblatex/doc/biblatex.pdf)
-* [Пакет для Российского ГОСТ](https://www.ctan.org/tex-archive/biblio/bibtex/contrib/gost) в bibtex
+* [Пакет для Российского ГОСТ](http://www.ctan.org/pkg/biblatex-gost) в bibtex
 
 
 Другие курсы по LaTeX
