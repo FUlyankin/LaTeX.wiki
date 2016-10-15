@@ -119,8 +119,11 @@ Knitr - развитие Sweave. Он был создан для более пр
 -----------------------
 * [Пакет с todo-шками!](http://ctan.altspu.ru/macros/latex/contrib/todonotes/todonotes.pdf) - Todonotes!
 * [Пакет для оформления кода!](http://mirror.macomnet.net/pub/CTAN/macros/latex/contrib/minted/minted.pdf) - Minted!
+
+* [Пакет цитирования](https://www.ctan.org/pkg/cite)   {cite} 
 * [Библиография в bibtex](http://www.ctan.org/pkg/biblatex)
-* [Пакет для Российского ГОСТ](http://www.ctan.org/pkg/biblatex-gost) в bibtex
+* [Пакет для Российского ГОСТ](http://www.ctan.org/pkg/biblatex-gost) в bibtex  {biblatex-gost}
+
 * Самый [смешной пакет](https://www.ctan.org/pkg/indentfirst) в мире! 
 
 
