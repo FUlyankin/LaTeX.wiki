@@ -40,10 +40,8 @@
 
 ------
 ## Преамбулы
-1. [Преамбула для души]( ) 
+1. [Преамбула для души](https://github.com/FUlyankin/LaTeX/raw/master/sem_4/for_soul.tex) 
 2. [Преамбула по ГОСТ]( )
-
-
 
 ------
 ## Agenda
@@ -62,7 +60,7 @@
 
 ### Занятие 1, дата
 * Уютненькая [Презентация](https://github.com/FUlyankin/LaTeX/raw/master/sem_1/presa.pdf )
-* Наш [первый документ](https://github.com/FUlyankin/LaTeX/raw/master/sem_1/Our%20first%20LaTeX%20doc.tex) 
+* Наш [первый документ](https://github.com/FUlyankin/LaTeX/raw/master/sem_1/Our%20first%20LaTeX%20doc.tex) в LaTeX 
 * [Математика в LaTeX](https://github.com/FUlyankin/LaTeX/raw/master/sem_1/%D0%BC%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0%20%D0%B2%20LaTeX.tex) 
 * Домашнее задание:
   * Если ты ещё не установил софт, то установи! Как? Смотри выше!
@@ -78,19 +76,23 @@
 * Задания для семинара
 
 ### Занятие 4
-
-
-* Шрифт вымогателя для дз можно скачать [тут!](http://www.dafont.com/phorssa.font)
-
+* [Теховский файл](https://github.com/FUlyankin/LaTeX/raw/master/sem_4/all.tex) оформление документа в целом
+* [Теховский файл](https://github.com/FUlyankin/LaTeX/raw/master/sem_4/kolont.tex) с кучей новых команд в преамбуле
 
 ### Занятие 5
-
+* [Теховский файл](https://github.com/FUlyankin/LaTeX/raw/master/sem_5/xetex.tex) работа со шрифтами в XeLaTeX
+* Хороший [менеджер по шрифтам](https://apps.ubuntu.com/cat/applications/precise/font-manager/) для Linux
+* Неплохой [менеджер по шрифтам](http://www.proximasoftware.com/fontexpert/) для Windows
+* Шрифт вымогателей можно скачать [тут!](http://www.dafont.com/phorssa.font)
+* [Магистерская дисертация](https://github.com/FUlyankin/LaTeX/raw/master/sem_5/KShilin_gost.zip) в ГОСТ от Шилина Кирилла Юрьевича!
+* [Преамбула по ГОСТ]( ) с моими корректировками!
 
 
 ### Занятие 6
-* [Несколько примеров](https://ru.sharelatex.com/learn/Biblatex_bibliography_styles) использования разных стилей для biber.
+* [Теховский файл](https://github.com/FUlyankin/LaTeX/raw/master/sem_6/my_bibliograthy.tex) создание библиографии в ручную
+* [Теховский файл](https://github.com/FUlyankin/LaTeX/raw/master/sem_6/biblatex.zip) работа в biblatex
+* Неплохая [шпаргалка по biber](https://github.com/FUlyankin/LaTeX/blob/master/sem_6/HSE.pdf) от вышкинского курса с coursera.
 
-* [Как создать свою тему](http://hamaluik.com/posts/better-beamer-themes/) инструкция step by step.
 
 ### Занятие 7: R, Markdown и Sweave
 * Основы работы в R-Sweave (R+LaTeX) в [одном файле](https://github.com/FUlyankin/LaTeX/raw/master/sem_7/R%2BLaTeX.Rnw )
@@ -113,6 +115,9 @@ Knitr - развитие Sweave. Он был создан для более пр
 * [Уроки](http://rmarkdown.rstudio.com/) по Markdown в R! Это шикарная страница. Обязательно посмотрите её!
 * [Перевод](http://spec.commonmark.org/dingus/) разметки Markdown в HTML!
 
+### Занятие 8
+* [Несколько примеров](https://ru.sharelatex.com/learn/Biblatex_bibliography_styles) использования разных стилей для biber.
+* [Как создать свою тему](http://hamaluik.com/posts/better-beamer-themes/) инструкция step by step.
 
 
 Полезные и не очень виньетки!
