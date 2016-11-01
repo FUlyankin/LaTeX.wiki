@@ -29,7 +29,7 @@ Texmaker - это редактор для теховских файлов. Дл�
 
 Нажмите ```Ctrl+Alt+T```, пропишите в консоли
 
-      ``` sudo apt-get install texlive-full texmaker```
+      `` sudo apt-get install texlive-full texmaker``
 
 Подождите около 20 минут. LaTeX на вашем компе. Вы - восхитительны!
 
