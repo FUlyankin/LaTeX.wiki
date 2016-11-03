@@ -44,16 +44,10 @@ Texmaker - это редактор для теховских файлов. Дл�
 Чтобы собрать в LaTeX свой первый документ, нужно проделать следующие дествия:  
 
 1. Заходим в настройки / настроить техмэйкер! Приписываем к строчке ```pdflatex -synctex=1 -interaction=nonstopmode %.tex``` приписочку ```xe```. То есть получаем  ```xelatex -interaction=nonstopmode %.tex```
-
 ![Изменение строки](https://github.com/FUlyankin/LaTeX/blob/master/settings_instruction/options_2.png)
 ![Изменение строки два](https://github.com/FUlyankin/LaTeX/blob/master/settings_instruction/options_3.png)
-
 2. Для windows: Меняем в редакторе кодировку c windows-1251 на utf-8
-
 ![Кодировка](https://github.com/FUlyankin/LaTeX/raw/master/settings_instruction/options_4.png)
-
 3. Переводим Texmaker из режима "Быстрая сборка" в режим "XeLaTeX". Скачиваем файл [Hello, world](https://github.com/FUlyankin/LaTeX/raw/master/settings_instruction/fast_start.tex) в отдельную папку, жмём кнопку ```XeLaTeX ```, чтобы запустить сборку файла. После жмём кнопку ```Просмотр pdf```. В папке, в которую вы сохранили теховский файлик, появилась куча различных файлов! Что они означают вы узнаете на паре... 
-
 ![Кнопки для сборки](https://github.com/FUlyankin/LaTeX/blob/master/settings_instruction/options_5.png)
-
 4. Попробуйте поэкспериментировать со сменой шрифтов! Найдите шрифт своей мечты! Если что-то не работает, то срочно пишите мне!
