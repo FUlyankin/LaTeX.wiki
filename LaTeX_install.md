@@ -6,7 +6,12 @@
 
 * Установите [[Texlive|https://www.tug.org/texlive/acquire-netinstall.html]]
 
-Texlive - это один из дистрибутивов системы LaTeX. Если латех уже установлен, то заново его ставить не надо. Вместо Texlive можно вполне установить конкурирующий дистрибутив латеха [[Miktex|http://miktex.org/howto/install-miktex]]. При выборе Miktex'а обязательно надо поставить все пакеты, для этого выбирайте не basic installer, а net installer.
+Texlive - это один из дистрибутивов системы LaTeX. Если латех уже установлен, то заново его ставить не надо. Вместо Texlive можно вполне установить конкурирующий дистрибутив латеха [[Miktex|http://miktex.org/howto/install-miktex]]. При выборе Miktex'а обязательно надо поставить все пакеты, для этого выбирайте не basic installer, а net installer. 
+
+     * При установке целесообразно отключить антивирус.
+     * От установки редактора TeXworks можно отказаться.
+
+
 
 * Установите [[Texmaker|http://www.xm1math.net/texmaker/]]
 
