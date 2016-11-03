@@ -44,8 +44,11 @@ Texmaker - это редактор для теховских файлов. Дл�
 Чтобы собрать в LaTeX свой первый документ, нужно проделать следующие дествия:  
 
 * Заходим в настройки / настроить техмэйкер! Приписываем к строчке 
+
     ```pdflatex -synctex=1 -interaction=nonstopmode %.tex``` 
+
 приписочку ```xe```. То есть получаем  
+
     ```xelatex -interaction=nonstopmode %.tex```
 
 ![Изменение строки](https://github.com/FUlyankin/LaTeX/blob/master/settings_instruction/options_2.png)
