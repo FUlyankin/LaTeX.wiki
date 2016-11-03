@@ -38,4 +38,16 @@ Texmaker - это редактор для теховских файлов. Дл�
 Texlive - это один из дистрибутивов системы LaTeX. Если латех уже установлен, то заново его ставить не надо.
 Texmaker - это редактор для теховских файлов. Для новичков в техе мы советуем попробовать его, а дальше выбрать один из многих-многих по вкусу.
 
+# Настройка XeLaTeX и сборка первого файла!
+
+Заходим в настройки / настроить техмэйкер!
+
+![Кнопка с настройками]( )
+
+Приписываем к строчке ```pdflatex -synctex=1 -interaction=nonstopmode %.tex``` приписочку xe  ```xelatex -interaction=nonstopmode %.tex```
+
+![Изменение строки](https://github.com/FUlyankin/LaTeX/blob/master/settings_instruction/options_2.png)
+![Изменение строки два](https://github.com/FUlyankin/LaTeX/blob/master/settings_instruction/options_3.png)
+
+
 
