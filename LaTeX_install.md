@@ -46,7 +46,7 @@
 
 * Заходим в настройки / настроить техмэйкер! Приписываем к строчке 
 
-```pdflatex -synctex=1 -interaction=nonstopmode %.tex```
+```latex -interaction=nonstopmode %.tex```
 
 приписочку ```xe```. То есть получаем  
 
