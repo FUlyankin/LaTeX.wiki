@@ -1,32 +1,41 @@
-# Установка LaTeX
+# Установка связки LaTeX-R-Rstudio
 
-### [Установка связки R - R-studio - LaTeX](https://github.com/bdemeshev/em301/wiki/R)
+В течение курса мы будем использовать довольно большое количество различных программ. Основными будут LaTeX и R. Тут можно найти подробную инструкцию по их установке, существующих дистрибутивах и о многом другом. Для первых занятий установка R необязательна. Однако к 7 занятию он должен стоять на каждом компьютере! LaTeX должен быть установлен у всех на компьютерах уже на первом занятии! Раздел про установку писался с помощью [странички Б.Б. Демешева](https://github.com/bdemeshev/em301/wiki/R). На ней можно найти много дополнительной инормации про R. Но вообще всего, что написано ниже для установки должно хватить.
 
 ## Windows
 
-* Установите [[Texlive|https://www.tug.org/texlive/acquire-netinstall.html]]
+* При установке целесообразно отключить антивирус.
+* Проверьте, что имя пользователя набрано английскими буквами. Если имя пользователя набрано кириллицей (например, "Иван"), то пользователя необходимо переименовать (например, "Ivan"). Из-за русских букв в имени пользователя будут возникать ошибки. Лучше сразу же их избежать. 
+* То же самое относится к используемым папкам и именам файлов. **Русских названий лучше избегать.**
+* Установите [[Texlive|https://www.tug.org/texlive/acquire-netinstall.html]]. Имейте в виду, что это займёт довольно много времени.
 
 Вместо Texlive можно вполне установить конкурирующий дистрибутив латеха [[Miktex|http://miktex.org/howto/install-miktex]]. При выборе Miktex'а обязательно надо поставить все пакеты, для этого выбирайте не basic installer, а net installer. 
     
-* При установке целесообразно отключить антивирус.
 * От установки редактора TeXworks можно отказаться.
-* Установите [[Texmaker|http://www.xm1math.net/texmaker/download.html]]
+* Установите [[Texmaker|http://www.xm1math.net/texmaker/download.html]].
+* Установите R. Можно установить на выбор: [классический R](http://cran.rstudio.com/bin/windows/base/) или [RRO, Revolution R Open](http://mran.revolutionanalytics.com/download/). Для новичков мы рекомендуем классический R. Для тех, кто хочет выжать максимум скорости и готов помучиться в случае чего --- RRO.
+* Установите [RStudio](http://www.rstudio.com/products/rstudio/download/).
+* Англоязычное [пятиминутное видео с установкой R и Rstudio](http://www.youtube.com/watch?v=eD07NznguA4)
 
 ## Mac
 
 * Установите [[Mactex |https://tug.org/mactex/]]
 * Установите [[Texmaker |http://www.xm1math.net/texmaker/]] 
-
+* Установите R. Можно установить на выбор: [классический R](http://cran.rstudio.com/bin/macosx/) или [RRO, Revolution R Open](http://mran.revolutionanalytics.com/download/). Для новичков мы рекомендуем классический R. Для тех, кто хочет выжать максимум скорости и готов помучиться в случае чего --- RRO.
+* Установите [RStudio](http://www.rstudio.com/products/rstudio/download/).
 
 ## Linux (Ubuntu)
 
 * Установите Texlive и Texmaker:
 
-Нажмите ```Ctrl+Alt+T```, пропишите в консоли
+Нажмите `Ctrl+Alt+T`, пропишите в консоли
 
        sudo apt-get install texlive-full texmaker
 
 Подождите (долго, но намного меньше чем на Windows). LaTeX на вашем компе. Вы - восхитительны!.
+
+* Установите R. Можно установить на выбор: классический R `sudo apt-get install r-base` или [RRO, Revolution R Open](http://mran.revolutionanalytics.com/download/). Для новичков мы рекомендуем классический R. Для тех, кто хочет выжать максимум скорости и готов помучиться в случае чего --- RRO.
+* Установите [RStudio](http://www.rstudio.com/products/rstudio/download/).
 
 
 # Настройка XeLaTeX и сборка первого файла!
