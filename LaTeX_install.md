@@ -44,7 +44,7 @@
 
 Чтобы собрать в LaTeX свой первый документ, нужно проделать следующие дествия:  
 
-* Для windows: Меняем в редакторе кодировку c windows-1251 на utf-8
+* Для windows: В опциях выбираем "Настроить TexMaker" и меняем в редакторе кодировку c windows-1251 на utf-8.
 
 ![Кодировка](https://github.com/FUlyankin/LaTeX/raw/master/settings_instruction/options_4.png)
 
