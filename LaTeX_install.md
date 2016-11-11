@@ -44,17 +44,6 @@
 
 Чтобы собрать в LaTeX свой первый документ, нужно проделать следующие дествия:  
 
-* Заходим в настройки / настроить техмэйкер! Приписываем к строчке 
-
-```latex -interaction=nonstopmode %.tex```
-
-приписочку ```xe```. То есть получаем  
-
-```xelatex -interaction=nonstopmode %.tex```
-
-![Изменение строки](https://github.com/FUlyankin/LaTeX/blob/master/settings_instruction/options_2.png)
-![Изменение строки два](https://github.com/FUlyankin/LaTeX/blob/master/settings_instruction/options_3.png)
-
 * Для windows: Меняем в редакторе кодировку c windows-1251 на utf-8
 
 ![Кодировка](https://github.com/FUlyankin/LaTeX/raw/master/settings_instruction/options_4.png)
@@ -65,8 +54,6 @@
 ![Кнопки для сборки](https://github.com/FUlyankin/LaTeX/blob/master/settings_instruction/options_5.png)
 
 * Попробуйте поэкспериментировать со сменой шрифтов! Найдите шрифт своей мечты! Если что-то не работает, то срочно пишите мне!
-
-
 
 
 # О разных дистрибутивах и редакторах.
