@@ -19,7 +19,7 @@ output: html_document
 ## Agenda
 
  1. Обо всём и ни о чём! Введение в TeX. Мотивация изучать TeX. XeLaTex. Немного о разных движках (PdfTex, XeLaTeX и т.д.). Математика в LaTeX.
- 2. XeTeX. Немного подробнее о шрифтах. Что такое юникод? Рисунки и таблицы в LaTeX.
+ 2. XeTeX. Немного подробнее о шрифтах. Что такое юникод? Рисунки и таблицы в LaTeX. Booktabs.
  3. Оформление документа в целом. Некоторые странные пакеты. Minted. 
  4. Список литературы, bibtex. Автоматические ссылки. Сбор одного файла из нескольких разных!
  5. Графика (Tikz). Великая и могучая Geogebra. Собственные команды и макросы.
@@ -67,13 +67,14 @@ output: html_document
  1. [Преамбула для души](https://github.com/FUlyankin/LaTeX/raw/master/sem_4/for_soul.tex) 
  2. [Преамбула по ГОСТ]( )  --- в разработке 
 
-## Логи семинаров
+## Логи семинаров (верный порядок) Если сделан лог, значи семинар готов к проведению.
 
 ### Занятие 1, 9 февраля 2017
 * Уютненькая [Презентация номер один](https://github.com/FUlyankin/LaTeX/raw/master/sem_1/presa.pdf)
 * Наш [первый документ](https://github.com/FUlyankin/LaTeX/raw/master/sem_1/Our%20first%20LaTeX%20doc.tex) в LaTeX 
 * [Математика в LaTeX](https://github.com/FUlyankin/LaTeX/raw/master/sem_1/math_Latex.tex) 
-* Тут будет задание номер один!
+
+* Домашнее задание
 
 ### Занятие 2 
 * Уютненькая [Презентация номер два]( )
@@ -81,27 +82,30 @@ output: html_document
 * Теховский файл [Картинки и таблицы](https://github.com/FUlyankin/LaTeX/raw/master/sem_2/%D0%9A%D0%B0%D1%80%D1%82%D0%B8%D0%BD%D0%BA%D0%B8%20%D0%B8%20%D1%82%D0%B0%D0%B1%D0%BB%D0%B8%D1%86%D1%8B.tex) в LaTeX. [Папка с картинками](https://github.com/FUlyankin/LaTeX/raw/master/sem_2/images.zip) для файла
 * Хороший [менеджер по шрифтам](https://apps.ubuntu.com/cat/applications/precise/font-manager/) для Linux
 * Неплохой [менеджер по шрифтам](http://www.proximasoftware.com/fontexpert/) для Windows
-* Шрифт вымогателей можно скачать [тут!](http://www.dafont.com/phorssa.font)
-
+* [Шрифт вымогателей](http://www.dafont.com/phorssa.font) для письма с угрозами
 
 * Задания для семинара 
-
 *[Всё, что нужно знать о кодировке]( http://local.joelonsoftware.com/wiki/%D0%90%D0%B1%D1%81%D0%BE%D0%BB%D1%8E%D1%82%D0%BD%D1%8B%D0%B9_%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D1%83%D0%BC,_%D0%BA%D0%BE%D1%82%D0%BE%D1%80%D1%8B%D0%B9_%D0%9A%D0%B0%D0%B6%D0%B4%D1%8B%D0%B9_%D0%A0%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA_%D0%9F%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%BD%D0%BE%D0%B3%D0%BE_%D0%9E%D0%B1%D0%B5%D1%81%D0%BF%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D1%8F_%D0%9E%D0%B1%D1%8F%D0%B7%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE_%D0%94%D0%BE%D0%BB%D0%B6%D0%B5%D0%BD_%D0%97%D0%BD%D0%B0%D1%82%D1%8C_%D0%BE_Unicode_%D0%B8_%D0%9D%D0%B0%D0%B1%D0%BE%D1%80%D0%B0%D1%85_%D0%A1%D0%B8%D0%BC%D0%B2%D0%BE%D0%BB%D0%BE%D0%B2) --- статья для дополнительного чтения!
+
+### Занятие 5
+* Теховский файл [Графика и Tikz](https://github.com/FUlyankin/LaTeX/raw/master/sem_3/%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D0%BA%D0%B0%20%D0%B2%20LaTeX.tex)
+* Теховский файл [Свои команды и макросы](https://github.com/FUlyankin/LaTeX/raw/master/sem_3/%D0%BC%D0%B0%D0%BA%D1%80%D0%BE%D1%81%D1%8B%20%D0%B8%20%D1%81%D1%87%D1%91%D1%82%D1%87%D0%B8%D0%BA%D0%B8.tex)
+
+* Задания для семинара
+* Решение заданий 
+
+
+
+## Логи семинаров (неверный порядок)
 
 
 ### Занятие 3
-* Теховский файл [Графика и Tikz](https://github.com/FUlyankin/LaTeX/raw/master/sem_3/%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D0%BA%D0%B0%20%D0%B2%20LaTeX.tex)
-* Теховский файл [Свои команды и макросы](https://github.com/FUlyankin/LaTeX/raw/master/sem_3/%D0%BC%D0%B0%D0%BA%D1%80%D0%BE%D1%81%D1%8B%20%D0%B8%20%D1%81%D1%87%D1%91%D1%82%D1%87%D0%B8%D0%BA%D0%B8.tex)
-* Задания для семинара
-
-
-### Занятие 4
 * [Теховский файл](https://github.com/FUlyankin/LaTeX/raw/master/sem_4/all.tex) оформление документа в целом
 * [Теховский файл](https://github.com/FUlyankin/LaTeX/raw/master/sem_4/kolont.tex) с кучей новых команд в преамбуле
 * Задания для семинара
 
 
-### Занятие 5
+### Занятие 4
 * [Магистерская дисертация](https://github.com/FUlyankin/LaTeX/raw/master/sem_5/KShilin_gost.zip) в ГОСТ от Шилина Кирилла Юрьевича
 * [Преамбула по ГОСТ]( ) --- в разработке
 * Задания для семинара
