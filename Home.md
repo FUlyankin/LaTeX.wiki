@@ -29,7 +29,9 @@ output: html_document
 
 ## Установка LaTeX
 
-**Домашнее задание номер нуль** --- установить LaTeX! [Подробная инструкция](https://github.com/FUlyankin/LaTeX/wiki/LaTeX_install) по установке и настройке LaTeX. [Инструкция по установке связки R-RStudio-LaTeX](https://github.com/bdemeshev/em301/wiki/R), а также куча других интересных вещей, связанных с R!
+**Домашнее задание номер нуль** --- установить LaTeX! 
+[Подробная инструкция](https://github.com/FUlyankin/LaTeX/wiki/LaTeX_install) по установке и настройке LaTeX. 
+[Инструкция по установке связки R-RStudio-LaTeX](https://github.com/bdemeshev/em301/wiki/R), а также куча других интересных вещей, связанных с R!
 
 ------------------
 
@@ -41,36 +43,29 @@ output: html_document
 
 Замечание ко всем книжкам! Следует использовать кодировку utf-8 для файлов. Если в книге есть строчка `\usepackage[cp1251]{inputenc}`, то её нужно заменить на `\usepackage[utf8]{inputenc}`.
 
+## Полезные ссылки и сервисы
 
-Полезные ссылки и сервисы
----------------
-
-*  Куча [различных примеров](http://www.latextemplates.com/) использования LaTeX, шаблоны
-*  Ещё [куча примеров](https://www.overleaf.com/latex/templates) использования LaTeX, шаблоны
+*  [Куча различных примеров](http://www.latextemplates.com/) использования LaTeX, шаблоны
+*  [Ещё куча примеров](https://www.overleaf.com/latex/templates) использования LaTeX, шаблоны
 *  Нарисуй символ мышкой [в окошечке](http://detexify.kirelabs.org/classify.html) и получи для него TeX-овскую команду
 *  [Сервис](http://latex2png.com/) для конвертации TeX-овского кода в картинку
-*  [Сервис](http://www.tablesgenerator.com/latex_tables) для рисования табличек
 *  [Главная страница](https://www.geogebra.org/cms/ru/) проекта Geogebra
-*  [Примеры рисунков в tikz](http://www.texample.net/tikz/)                
+*  [Примеры рисунков в Tikz](http://www.texample.net/tikz/)                
 *  [Куча](http://tex.stackexchange.com/questions/158668/nice-scientific-pictures-show-off) разной безумной анимации и картинок, сделанных с помощью LaTeX
 *  [Темы для презентаций](https://www.hartwork.org/beamer-theme-matrix/) в Beamer
 *  [Три базовые открытые презентации](https://www.overleaf.com/latex/learn/free-online-introduction-to-latex-part-1#.V_o9Bh8xDqN), из которых я кое-что спёр для курса
-
 
 **Свои вопросы по LaTeX** лучше всего задать на [tex.stackexchange.com](http://tex.stackexchange.com/)
 
 * Онлайн редактор [Sharelatex](https://www.sharelatex.com/)
 * Онлайн редактор [Overleaf](https://www.overleaf.com/)
 
------
-
+--------------
 
 ## Преамбулы
 
  1. [Преамбула для души](https://github.com/FUlyankin/LaTeX/raw/master/sem_4/for_soul.tex) 
  2. [Преамбула по ГОСТ]( )  --- в разработке 
-
-
 
 ## Логи семинаров
 
