@@ -31,7 +31,6 @@ output: html_document
 
 **Домашнее задание номер нуль** --- установить LaTeX! 
 [Подробная инструкция](https://github.com/FUlyankin/LaTeX/wiki/LaTeX_install) по установке и настройке LaTeX. 
-[Инструкция по установке связки R-RStudio-LaTeX](https://github.com/bdemeshev/em301/wiki/R), а также куча других интересных вещей, связанных с R!
 
 ------------------
 
