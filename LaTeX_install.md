@@ -42,11 +42,12 @@
   * Если у вас имеются проблемы с установкой пакетов, то скорее всего вам не хватает "подгружателя". Проблему вылечат команды: 
  `sudo apt-get install gfortran`
  `sudo apt-get install libcurl4-openssl-dev libssl-dev`
+
   * Если у вас возникли проблемы с установкой самого нового R в ubuntu 16.04 LTS, то прочтите [туториал](https://www.digitalocean.com/community/tutorials/how-to-install-r-on-ubuntu-16-04-2) и используйте команды:
-    sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys E298A3A825C0D65DFD57CBB651716619E084DAB9
-    sudo add-apt-repository 'deb [arch=amd64,i386] https://cran.rstudio.com/bin/linux/ubuntu xenial/'
-    sudo apt-get update
-    sudo apt-get install r-base
+          sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys E298A3A825C0D65DFD57CBB651716619E084DAB9
+          sudo add-apt-repository 'deb [arch=amd64,i386] https://cran.rstudio.com/bin/linux/ubuntu xenial/'
+          sudo apt-get update
+          sudo apt-get install r-base
 
 # Настройка XeLaTeX и сборка первого файла!
 
