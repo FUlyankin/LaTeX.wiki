@@ -2,7 +2,7 @@
 
 В течение курса мы будем использовать довольно большое количество различных программ. Основными будут LaTeX и R. Тут можно найти подробную инструкцию по их установке. **LaTeX должен быть установлен у всех на компьютерах уже на первом занятии!** Установка R для первых занятий необязательна.
 
-Раздел про установку писался с помощью [СтRаницы пRо R Б.Б. Демешева](https://github.com/bdemeshev/em301/wiki/R). На ней можно найти много дополнительной инормации про R. Тем не менее информации ниже для установки должно хватить.
+Раздел про установку писался с помощью [СтRаницы пRо R Демешева Б.Б.](https://github.com/bdemeshev/em301/wiki/R). На ней можно найти много дополнительной инормации про R. Тем не менее информации ниже для установки должно хватить.
 
 ## Windows
 
@@ -42,12 +42,7 @@
   * Если у вас имеются проблемы с установкой пакетов, то скорее всего вам не хватает "подгружателя". Проблему вылечат команды: 
  `sudo apt-get install gfortran`
  `sudo apt-get install libcurl4-openssl-dev libssl-dev`
-
-  * Если у вас возникли проблемы с установкой самого нового R в ubuntu 16.04 LTS, то прочтите [туториал](https://www.digitalocean.com/community/tutorials/how-to-install-r-on-ubuntu-16-04-2) и используйте команды:
-          sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys E298A3A825C0D65DFD57CBB651716619E084DAB9
-          sudo add-apt-repository 'deb [arch=amd64,i386] https://cran.rstudio.com/bin/linux/ubuntu xenial/'
-          sudo apt-get update
-          sudo apt-get install r-base
+  * Если у вас возникли проблемы с установкой самого нового R в ubuntu 16.04 LTS, то прочтите [туториал](https://www.digitalocean.com/community/tutorials/how-to-install-r-on-ubuntu-16-04-2).
 
 # Настройка XeLaTeX и сборка первого файла!
 
