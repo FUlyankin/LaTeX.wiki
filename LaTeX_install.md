@@ -36,7 +36,7 @@
 
 Немного подождите. LaTeX на вашем компе. Вы восхитительны!
 
-* Установите R. Можно установить на выбор: классический R `sudo apt-get install r-base` или [MRO, Microsoft R Open](http://mran.revolutionanalytics.com/download/). Для новичков мы рекомендуем классический R. Для тех, кто хочет выжать максимум скорости и готов помучиться в случае чего --- MRO.
+* Установите R. Можно установить на выбор: классический R `sudo apt-get install r-base` или [MRO, Microsoft R Open](http://mran.revolutionanalytics.com/download/). Для новичков мы рекомендуем классический R. Для тех, кто хочет выжать максимум скорости и готов помучиться в случае чего - MRO.
 * Установите [RStudio](http://www.rstudio.com/products/rstudio/download/).
 * Примечания: 
   * Если у вас имеются проблемы с установкой пакетов, то, скорее всего, вам не хватает "подгружателя". Проблему, скорее всего, вылечат команды: `sudo apt-get install gfortran` и  `sudo apt-get install libcurl4-openssl-dev libssl-dev`.
