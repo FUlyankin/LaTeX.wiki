@@ -23,7 +23,7 @@
 
 * Установите [[Mactex |https://tug.org/mactex/]]
 * Установите [[Texmaker |http://www.xm1math.net/texmaker/]] 
-* Установите R. Можно установить на выбор: [классический R](http://cran.rstudio.com/bin/macosx/) или [MRO, Microsoft R Open](http://mran.revolutionanalytics.com/download/). Для новичков мы рекомендуем классический R. Для тех, кто хочет выжать максимум скорости и готов помучиться в случае чего -- MRO.
+* Установите R. Можно установить на выбор: [классический R](http://cran.rstudio.com/bin/macosx/) или [MRO, Microsoft R Open](http://mran.revolutionanalytics.com/download/). Для новичков мы рекомендуем классический R. Для тех, кто хочет выжать максимум скорости и готов помучиться в случае чего - MRO.
 * Установите [RStudio](http://www.rstudio.com/products/rstudio/download/).
 
 ## Linux (Ubuntu)
