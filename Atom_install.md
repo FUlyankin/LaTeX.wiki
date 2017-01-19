@@ -3,4 +3,4 @@
 
 Atom - это бесплатный открытый текстовый редактор, созданый ребятами с Github, на котором вы читаете эту страничку. Atom подходит для редактирования абсолютно всего. Единственное, что от вас требуется - установить парочку пакетов.
 
-    <iframe width="560" height="315" src="https://www.youtube.com/embed/Y7aEiVwBAdk" frameborder="0" allowfullscreen></iframe> 
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Y7aEiVwBAdk" frameborder="0" allowfullscreen></iframe> 
