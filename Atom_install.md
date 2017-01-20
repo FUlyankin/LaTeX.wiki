@@ -23,23 +23,23 @@ Atom - это бесплатный открытый текстовый реда�
 
 * Что мы видим? Во-первых нет подсветки синтаксиса, как в Texmakere. Строки очень неудобно уходят за рамки экрана. И как вообще собирать pdf? 
 
-![atom_1](  ) 
+![atom_1]( https://raw.githubusercontent.com/FUlyankin/LaTeX/master/settings_instruction/atom_1.png) 
 
 * Тыкаем `Install a Package`. Находим пакет для подсветки кода: **language-latex** Выглядит симпатично. Жмём `Install`.
 
-![atom_2](  ) 
+![atom_2]( https://raw.githubusercontent.com/FUlyankin/LaTeX/master/settings_instruction/atom_2.png) 
 
 * Как только закончится установка, открываем меню с настройками. Выбираем всё так, как хочет ваша душа. Отлично! У нашего кода появились красивости. Рекомендую поставить галочку у Soft Wrap, это решит проблему с пробиванием строками границы экрана. Точно также можно поставить галочку у Soft Wrap во вкладке Editor. Это решит проблему с пробиванием границы экрана для абсолютно всех программ, которые вы будете открывать в Atom, а не только для LaTeX. Там же можно переместить или вообще отключить подозрительную черту. Она используется в Atom как красная строка в школьных тетрадях. Вы сами ставите её где хотите, чтобы не писать код за её границей. 
 
-![atom_5]( )
+![atom_5](https://github.com/FUlyankin/LaTeX/blob/master/settings_instruction/atom_5.png)
 
 * Находим пакет **latex** - самый главный пакет, который отвечает за компиляцию и связь с Texlive. Устанавливаем его. Переходим в настройки. В Engine выбираем в качестве движка xelatex. Ставим галочку под Enable Shell Escape. 
 
-![atom_3]( )
+![atom_3](https://raw.githubusercontent.com/FUlyankin/LaTeX/master/settings_instruction/atom_3.png)
 
 Во вкладке Opener выбираем pdf-view. Видим несколько жизненно-важных сочетаний клавиш. `ctrl-alt-b` заставляет файл скомпилироваться, `ctrl-alt-c` удаляет всякий хлам. Если интересно, то читаем инструкцию.
 
-![atom_4]( )
+![atom_4](https://github.com/FUlyankin/LaTeX/blob/master/settings_instruction/atom_4.png)
 
 * Устанавливаем пакет **pdf-view**. Он позволяет открывать pdf прямо в Atom.
 * Во вкладке Themes можно подобрать тему по вкусу.
@@ -56,7 +56,7 @@ Atom - это бесплатный открытый текстовый реда�
 * Создаём новый документ с расширением .md, открываем его в Atom. Жмём сверху Packages/Markdown preview/Toggle Preview. Справа открывается предпросмотр. Набираем что-нибудь и видим как это выглядит в итоговом файле. 
 * Жмём Packages/Markdown to PDF/Convert. Получаем Pdfку. 
 
-[!atom_6]( )
+[!atom_6](https://github.com/FUlyankin/LaTeX/blob/master/settings_instruction/atom_6.png)
 
 
 Другие полезные пакеты 
@@ -73,5 +73,5 @@ Atom очень гибкая штука, для которой существу�
 На [сайте Atom](https://atom.io/packages) можно посмотреть какие пакеты были популярны на этой неделе. 
 
 
-[!картинка с эмблемой атома]( )
+[!картинка с эмблемой атома](https://github.com/FUlyankin/LaTeX/blob/master/settings_instruction/atom_logo.png)
 
