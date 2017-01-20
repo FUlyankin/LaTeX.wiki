@@ -72,6 +72,5 @@ Atom очень гибкая штука, для которой существу�
 
 На [сайте Atom](https://atom.io/packages) можно посмотреть какие пакеты были популярны на этой неделе. 
 
-
-[!pic_at](https://raw.githubusercontent.com/FUlyankin/LaTeX/master/settings_instruction/atom_logo.png)
+[!pic_at](https://github.com/FUlyankin/LaTeX/master/settings_instruction/atom_logo.png)
 
