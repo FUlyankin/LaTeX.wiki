@@ -56,7 +56,7 @@ Atom - это бесплатный открытый текстовый реда�
 * Создаём новый документ с расширением .md, открываем его в Atom. Жмём сверху Packages/Markdown preview/Toggle Preview. Справа открывается предпросмотр. Набираем что-нибудь и видим как это выглядит в итоговом файле. 
 * Жмём Packages/Markdown to PDF/Convert. Получаем Pdfку. 
 
-[!atom_6](https://github.com/FUlyankin/LaTeX/blob/master/settings_instruction/atom_6.png)
+![atom_6](https://github.com/FUlyankin/LaTeX/blob/master/settings_instruction/atom_6.png)
 
 
 Другие полезные пакеты 
